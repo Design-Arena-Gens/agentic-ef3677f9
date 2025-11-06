@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 245 245 255;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-slate-800 antialiased;
+}
+
+.container-responsive {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.button-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-brand-600 px-6 py-3 text-white shadow-glow transition-transform hover:-translate-y-0.5 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-brand-400;
+}
+
+.badge-soft {
+  @apply rounded-full bg-brand-50 text-brand-700 px-3 py-1 text-xs font-semibold border border-brand-100;
+}
+
+.card {
+  @apply rounded-2xl border border-slate-200/60 bg-white/70 backdrop-blur-xs shadow-sm hover:shadow-md transition-shadow;
+}
